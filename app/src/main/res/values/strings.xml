@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">MovieShelf</string>
+    <string name="fake_network_online">Fake network online</string>
+    <string name="loading_movies">Loading movies</string>
+    <string name="refresh">Refresh</string>
+    <string name="retry">Retry</string>
+    <string name="offline_banner">Offline - showing saved data</string>
+    <string name="favorites_only">Favorites only</string>
+    <string name="no_favorites">No favorites yet.</string>
+    <string name="no_movies">No movies available.</string>
+    <string name="movie_details">%1$d · Rating %2$.1f</string>
+    <string name="add_favorite">Add %1$s to favorites</string>
+    <string name="remove_favorite">Remove %1$s from favorites</string>
+    <string name="load_error">Can’t load movies. Check your connection and try again.</string>
+</resources>
